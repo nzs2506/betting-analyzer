@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T14:57:07.415551",
+  "generated_at": "2026-11-28T23:16:12.369918",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 24,
-    "fixtures_found": 111,
-    "with_odds": 52,
+    "leagues_checked": 22,
+    "fixtures_found": 81,
+    "with_odds": 42,
     "leagues_detail": [
       [
         "bra.1",
@@ -17,7 +17,7 @@
       [
         "bra.2",
         "Бразилия Серия Б",
-        "ok"
+        "no_matches"
       ],
       [
         "bra.3",
@@ -32,7 +32,7 @@
       [
         "arg.2",
         "Аргентина Насьональ Б",
-        "ok"
+        "no_matches"
       ],
       [
         "chi.1",
@@ -274,14 +274,14 @@
         "away_pts": 54,
         "home_form": "DLWLL",
         "away_form": "LDLWD",
-        "home_odds": 2.02,
-        "draw_odds": 3.45,
-        "away_odds": 3.05,
+        "home_odds": 1.94,
+        "draw_odds": 3.55,
+        "away_odds": 3.15,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-11-29T00:00Z",
         "value_team": "Bahia",
         "value_side": "away",
-        "value_odds": 3.05,
+        "value_odds": 3.15,
         "value_pos": 6,
         "pos_diff": 8,
         "settlement": {
@@ -290,41 +290,6 @@
           "label": "матч не завершен"
         },
         "signal_id": "espn:401841336"
-      }
-    },
-    {
-      "league": "Норвегия Элитесерен",
-      "match": {
-        "source": "espn",
-        "event_id": "401843491",
-        "fixture_id": null,
-        "league_slug": "nor.1",
-        "league_id": null,
-        "season": null,
-        "home": "IK Start",
-        "away": "Sarpsborg FK",
-        "home_pos": 16,
-        "away_pos": 9,
-        "home_pts": 22,
-        "away_pts": 31,
-        "home_form": "WLLWL",
-        "away_form": "LLLWL",
-        "home_odds": 2.38,
-        "draw_odds": 3.35,
-        "away_odds": 2.4,
-        "bookmaker": "PMU (FR)",
-        "time": "2026-11-29T16:00Z",
-        "value_team": "Sarpsborg FK",
-        "value_side": "away",
-        "value_odds": 2.4,
-        "value_pos": 9,
-        "pos_diff": 7,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401843491"
       }
     },
     {
@@ -344,14 +309,14 @@
         "away_pts": 58,
         "home_form": "LWWWW",
         "away_form": "WWDLW",
-        "home_odds": 1.92,
-        "draw_odds": 3.55,
-        "away_odds": 2.95,
+        "home_odds": 2.0,
+        "draw_odds": 3.5,
+        "away_odds": 2.85,
         "bookmaker": "PMU (FR)",
         "time": "2026-11-29T03:30Z",
         "value_team": "FC Dallas",
         "value_side": "away",
-        "value_odds": 2.95,
+        "value_odds": 2.85,
         "value_pos": 2,
         "pos_diff": 5,
         "settlement": {
