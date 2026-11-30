@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-29T23:38:50.896996",
+  "generated_at": "2026-11-30T18:10:04.286028",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 9,
-    "fixtures_found": 15,
-    "with_odds": 4,
+    "leagues_checked": 10,
+    "fixtures_found": 38,
+    "with_odds": 11,
     "leagues_detail": [
       [
         "bra.1",
         "Бразилия Серия А",
-        "no_matches"
+        "ok"
       ],
       [
         "bra.2",
@@ -32,7 +32,7 @@
       [
         "arg.2",
         "Аргентина Насьональ Б",
-        "no_matches"
+        "ok"
       ],
       [
         "chi.1",
@@ -62,7 +62,7 @@
       [
         "par.1",
         "Парагвай Примера",
-        "no_matches"
+        "ok"
       ],
       [
         "per.1",
@@ -87,7 +87,7 @@
       [
         "usa.1",
         "США MLS",
-        "no_matches"
+        "ok"
       ],
       [
         "usa.2",
@@ -112,7 +112,7 @@
       [
         "ind.1",
         "Индия Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "idn.1",
@@ -162,7 +162,7 @@
       [
         "nor.1",
         "Норвегия Элитесерен",
-        "ok"
+        "no_matches"
       ],
       [
         "nor.2",
@@ -182,7 +182,7 @@
       [
         "den.1",
         "Дания Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "den.2",
@@ -197,7 +197,7 @@
       [
         "sco.1",
         "Шотландия Премьершип",
-        "no_matches"
+        "ok"
       ],
       [
         "sco.2",
@@ -217,7 +217,7 @@
       [
         "tur.1",
         "Турция Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "tur.2",
@@ -256,6 +256,42 @@
       ]
     ]
   },
-  "results": [],
-  "history_count": 135
+  "results": [
+    {
+      "league": "Мексика Лига MX",
+      "match": {
+        "source": "espn",
+        "event_id": "401931999",
+        "fixture_id": null,
+        "league_slug": "mex.1",
+        "league_id": null,
+        "season": null,
+        "home": "Monterrey",
+        "away": "Guadalajara",
+        "home_pos": 6,
+        "away_pos": 1,
+        "home_pts": 27,
+        "away_pts": 33,
+        "home_form": "WDWWL",
+        "away_form": "WLWDW",
+        "home_odds": 2.41,
+        "draw_odds": 3.29,
+        "away_odds": 3.05,
+        "bookmaker": "Pinnacle",
+        "time": "2026-12-02T20:00Z",
+        "value_team": "Guadalajara",
+        "value_side": "away",
+        "value_odds": 3.05,
+        "value_pos": 1,
+        "pos_diff": 5,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        },
+        "signal_id": "espn:401931999"
+      }
+    }
+  ],
+  "history_count": 136
 }
