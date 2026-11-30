@@ -109,6 +109,7 @@
         "espn:401892143",
         "espn:401892159",
         "espn:401896812",
+        "espn:401931999",
         "espn:401933721",
         "espn:401933727",
         "espn:761677",
@@ -272,11 +273,12 @@
         "espn:401933721": "completed|lose|2:2",
         "espn:401888236": "completed|lose|3:1",
         "espn:401843491": "completed|lose|2:1",
-        "espn:401850700": "pending||",
+        "espn:401850700": "completed|lose|2:1",
         "espn:401842892": "completed|lose|5:0",
-        "espn:401933727": "completed|lose|1:0"
+        "espn:401933727": "completed|lose|1:0",
+        "espn:401931999": "pending||"
       },
-      "last_seen_report": "2026-11-29T23:38:50.896996",
+      "last_seen_report": "2026-11-30T18:10:04.286028",
       "last_heartbeat_slot": "2026-11-29:morning",
       "last_empty_report": "2026-11-24T16:53:07.831447"
     },
@@ -389,6 +391,7 @@
         "espn:401892143",
         "espn:401892159",
         "espn:401896812",
+        "espn:401931999",
         "espn:401933721",
         "espn:401933727",
         "espn:761677",
@@ -552,11 +555,12 @@
         "espn:401933721": "completed|lose|2:2",
         "espn:401888236": "completed|lose|3:1",
         "espn:401843491": "completed|lose|2:1",
-        "espn:401850700": "pending||",
+        "espn:401850700": "completed|lose|2:1",
         "espn:401842892": "completed|lose|5:0",
-        "espn:401933727": "completed|lose|1:0"
+        "espn:401933727": "completed|lose|1:0",
+        "espn:401931999": "pending||"
       },
-      "last_seen_report": "2026-11-29T23:38:50.896996",
+      "last_seen_report": "2026-11-30T18:10:04.286028",
       "last_heartbeat_slot": "2026-06-21:evening",
       "last_empty_report": "2026-06-22T18:58:38.572929",
       "send_error": "403"
@@ -670,6 +674,7 @@
         "espn:401892143",
         "espn:401892159",
         "espn:401896812",
+        "espn:401931999",
         "espn:401933721",
         "espn:401933727",
         "espn:761677",
@@ -833,11 +838,12 @@
         "espn:401933721": "completed|lose|2:2",
         "espn:401888236": "completed|lose|3:1",
         "espn:401843491": "completed|lose|2:1",
-        "espn:401850700": "pending||",
+        "espn:401850700": "completed|lose|2:1",
         "espn:401842892": "completed|lose|5:0",
-        "espn:401933727": "completed|lose|1:0"
+        "espn:401933727": "completed|lose|1:0",
+        "espn:401931999": "pending||"
       },
-      "last_seen_report": "2026-11-29T23:38:50.896996",
+      "last_seen_report": "2026-11-30T18:10:04.286028",
       "send_error": "403"
     },
     "351131518": {
@@ -949,6 +955,7 @@
         "espn:401892143",
         "espn:401892159",
         "espn:401896812",
+        "espn:401931999",
         "espn:401933721",
         "espn:401933727",
         "espn:761677",
@@ -1112,13 +1119,14 @@
         "espn:401933721": "completed|lose|2:2",
         "espn:401888236": "completed|lose|3:1",
         "espn:401843491": "completed|lose|2:1",
-        "espn:401850700": "pending||",
+        "espn:401850700": "completed|lose|2:1",
         "espn:401842892": "completed|lose|5:0",
-        "espn:401933727": "completed|lose|1:0"
+        "espn:401933727": "completed|lose|1:0",
+        "espn:401931999": "pending||"
       },
-      "last_seen_report": "2026-11-29T23:38:50.896996",
+      "last_seen_report": "2026-11-30T18:10:04.286028",
       "send_error": "403"
     }
   },
-  "last_report": "2026-11-29T23:38:50.896996"
+  "last_report": "2026-11-30T18:10:04.286028"
 }
