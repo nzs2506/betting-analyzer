@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T18:10:04.286028",
+  "generated_at": "2026-12-02T01:00:21.830211",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 10,
-    "fixtures_found": 38,
-    "with_odds": 11,
+    "leagues_checked": 16,
+    "fixtures_found": 44,
+    "with_odds": 16,
     "leagues_detail": [
       [
         "bra.1",
@@ -47,12 +47,12 @@
       [
         "uru.1",
         "Уругвай Лига",
-        "no_matches"
+        "ok"
       ],
       [
         "ecu.1",
         "Эквадор ЛигаПро",
-        "ok"
+        "no_matches"
       ],
       [
         "bol.1",
@@ -67,7 +67,7 @@
       [
         "per.1",
         "Перу Лига 1",
-        "no_matches"
+        "ok"
       ],
       [
         "ven.1",
@@ -97,7 +97,7 @@
       [
         "jpn.1",
         "Япония J-League",
-        "no_matches"
+        "ok"
       ],
       [
         "jpn.2",
@@ -112,7 +112,7 @@
       [
         "ind.1",
         "Индия Суперлига",
-        "no_matches"
+        "ok"
       ],
       [
         "idn.1",
@@ -162,7 +162,7 @@
       [
         "nor.1",
         "Норвегия Элитесерен",
-        "no_matches"
+        "ok"
       ],
       [
         "nor.2",
@@ -217,7 +217,7 @@
       [
         "tur.1",
         "Турция Суперлига",
-        "no_matches"
+        "ok"
       ],
       [
         "tur.2",
@@ -237,7 +237,7 @@
       [
         "aut.1",
         "Австрия Бундеслига",
-        "no_matches"
+        "ok"
       ],
       [
         "bel.1",
@@ -258,6 +258,41 @@
   },
   "results": [
     {
+      "league": "Бразилия Серия А",
+      "match": {
+        "source": "espn",
+        "event_id": "401841343",
+        "fixture_id": null,
+        "league_slug": "bra.1",
+        "league_id": null,
+        "season": null,
+        "home": "Palmeiras",
+        "away": "Coritiba",
+        "home_pos": 2,
+        "away_pos": 12,
+        "home_pts": 74,
+        "away_pts": 46,
+        "home_form": "WLDLL",
+        "away_form": "DWLLW",
+        "home_odds": 2.95,
+        "draw_odds": 3.65,
+        "away_odds": 2.17,
+        "bookmaker": "Unibet (SE)",
+        "time": "2026-12-03T00:30Z",
+        "value_team": "Palmeiras",
+        "value_side": "home",
+        "value_odds": 2.95,
+        "value_pos": 2,
+        "pos_diff": 10,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        },
+        "signal_id": "espn:401841343"
+      }
+    },
+    {
       "league": "Мексика Лига MX",
       "match": {
         "source": "espn",
@@ -274,11 +309,11 @@
         "away_pts": 33,
         "home_form": "WDWWL",
         "away_form": "WLWDW",
-        "home_odds": 2.41,
-        "draw_odds": 3.29,
+        "home_odds": 2.25,
+        "draw_odds": 3.2,
         "away_odds": 3.05,
-        "bookmaker": "Pinnacle",
-        "time": "2026-12-02T20:00Z",
+        "bookmaker": "Betsson",
+        "time": "2026-12-04T03:00Z",
         "value_team": "Guadalajara",
         "value_side": "away",
         "value_odds": 3.05,
@@ -293,5 +328,5 @@
       }
     }
   ],
-  "history_count": 136
+  "history_count": 137
 }
