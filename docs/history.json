@@ -31,9 +31,14 @@
         "value_pos": 2,
         "pos_diff": 10,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 1,
+          "away_score": 1,
+          "score": "1:1",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -41,7 +46,7 @@
       "id": "espn:401931999",
       "league": "Мексика Лига MX",
       "first_seen": "2026-11-30T18:10:04.286028",
-      "last_seen": "2026-12-02T01:00:21.830211",
+      "last_seen": "2026-12-03T06:05:18.789166",
       "match": {
         "source": "espn",
         "event_id": "401931999",
@@ -57,14 +62,14 @@
         "away_pts": 33,
         "home_form": "WDWWL",
         "away_form": "WLWDW",
-        "home_odds": 2.25,
+        "home_odds": 2.45,
         "draw_odds": 3.2,
-        "away_odds": 3.05,
+        "away_odds": 2.75,
         "bookmaker": "Betsson",
         "time": "2026-12-04T03:00Z",
         "value_team": "Guadalajara",
         "value_side": "away",
-        "value_odds": 3.05,
+        "value_odds": 2.75,
         "value_pos": 1,
         "pos_diff": 5,
         "settlement": {
@@ -5735,5 +5740,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-02T01:00:21.830211"
+  "generated_at": "2026-12-03T06:05:18.789166"
 }
