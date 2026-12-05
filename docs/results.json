@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T09:27:32.690341",
+  "generated_at": "2026-12-05T00:33:12.852900",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 22,
-    "fixtures_found": 101,
-    "with_odds": 44,
+    "leagues_checked": 21,
+    "fixtures_found": 97,
+    "with_odds": 41,
     "leagues_detail": [
       [
         "bra.1",
@@ -67,7 +67,7 @@
       [
         "per.1",
         "Перу Лига 1",
-        "ok"
+        "no_matches"
       ],
       [
         "ven.1",
@@ -274,14 +274,14 @@
         "away_pts": 65,
         "home_form": "DWLDD",
         "away_form": "WDWWW",
-        "home_odds": 2.38,
+        "home_odds": 2.28,
         "draw_odds": 3.55,
-        "away_odds": 2.7,
+        "away_odds": 2.85,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
         "value_team": "Colo Colo",
         "value_side": "away",
-        "value_odds": 2.7,
+        "value_odds": 2.85,
         "value_pos": 1,
         "pos_diff": 13,
         "settlement": {
@@ -344,14 +344,14 @@
         "away_pts": 44,
         "home_form": "LDLLW",
         "away_form": "LWDWW",
-        "home_odds": 2.05,
-        "draw_odds": 3.35,
-        "away_odds": 3.45,
+        "home_odds": 1.88,
+        "draw_odds": 3.6,
+        "away_odds": 3.8,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
         "value_team": "Coquimbo Unido",
         "value_side": "away",
-        "value_odds": 3.45,
+        "value_odds": 3.8,
         "value_pos": 4,
         "pos_diff": 9,
         "settlement": {
@@ -379,14 +379,14 @@
         "away_pts": 23,
         "home_form": "LLLLW",
         "away_form": "WDWDW",
-        "home_odds": 2.25,
-        "draw_odds": 2.95,
-        "away_odds": 2.9,
+        "home_odds": 2.35,
+        "draw_odds": 2.9,
+        "away_odds": 2.75,
         "bookmaker": "PMU (FR)",
         "time": "2026-12-06T10:30Z",
         "value_team": "Kocaelispor",
         "value_side": "away",
-        "value_odds": 2.9,
+        "value_odds": 2.75,
         "value_pos": 8,
         "pos_diff": 5,
         "settlement": {
