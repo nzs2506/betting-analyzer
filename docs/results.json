@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T15:05:45.363979",
+  "generated_at": "2026-12-05T23:45:33.873449",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 20,
-    "fixtures_found": 79,
-    "with_odds": 35,
+    "leagues_checked": 18,
+    "fixtures_found": 61,
+    "with_odds": 30,
     "leagues_detail": [
       [
         "bra.1",
@@ -62,7 +62,7 @@
       [
         "par.1",
         "Парагвай Примера",
-        "ok"
+        "no_matches"
       ],
       [
         "per.1",
@@ -72,7 +72,7 @@
       [
         "ven.1",
         "Венесуэла Примера",
-        "ok"
+        "no_matches"
       ],
       [
         "mex.1",
@@ -309,14 +309,14 @@
         "away_pts": 27,
         "home_form": "LWWLL",
         "away_form": "DWDDW",
-        "home_odds": 2.32,
-        "draw_odds": 3.67,
-        "away_odds": 3.0,
+        "home_odds": 2.3,
+        "draw_odds": 3.71,
+        "away_odds": 3.07,
         "bookmaker": "Pinnacle",
         "time": "2026-12-06T06:00Z",
         "value_team": "Yokohama F. Marinos",
         "value_side": "away",
-        "value_odds": 3.0,
+        "value_odds": 3.07,
         "value_pos": 7,
         "pos_diff": 12,
         "settlement": {
@@ -339,21 +339,21 @@
         "home": "O'Higgins",
         "away": "Coquimbo Unido",
         "home_pos": 13,
-        "away_pos": 4,
+        "away_pos": 5,
         "home_pts": 32,
         "away_pts": 44,
         "home_form": "LDLLW",
         "away_form": "LWDWW",
-        "home_odds": 1.88,
-        "draw_odds": 3.6,
-        "away_odds": 3.8,
+        "home_odds": 1.75,
+        "draw_odds": 3.7,
+        "away_odds": 4.35,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
         "value_team": "Coquimbo Unido",
         "value_side": "away",
-        "value_odds": 3.8,
-        "value_pos": 4,
-        "pos_diff": 9,
+        "value_odds": 4.35,
+        "value_pos": 5,
+        "pos_diff": 8,
         "settlement": {
           "status": "pending",
           "icon": "⚪",

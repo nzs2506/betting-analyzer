@@ -4,7 +4,7 @@
       "id": "espn:401850708",
       "league": "Чили Примера",
       "first_seen": "2026-12-04T09:27:32.690341",
-      "last_seen": "2026-12-05T15:05:45.363979",
+      "last_seen": "2026-12-05T23:45:33.873449",
       "match": {
         "source": "espn",
         "event_id": "401850708",
@@ -41,7 +41,7 @@
       "id": "espn:401877511",
       "league": "Япония J-League",
       "first_seen": "2026-12-04T09:27:32.690341",
-      "last_seen": "2026-12-05T15:05:45.363979",
+      "last_seen": "2026-12-05T23:45:33.873449",
       "match": {
         "source": "espn",
         "event_id": "401877511",
@@ -57,14 +57,14 @@
         "away_pts": 27,
         "home_form": "LWWLL",
         "away_form": "DWDDW",
-        "home_odds": 2.32,
-        "draw_odds": 3.67,
-        "away_odds": 3.0,
+        "home_odds": 2.3,
+        "draw_odds": 3.71,
+        "away_odds": 3.07,
         "bookmaker": "Pinnacle",
         "time": "2026-12-06T06:00Z",
         "value_team": "Yokohama F. Marinos",
         "value_side": "away",
-        "value_odds": 3.0,
+        "value_odds": 3.07,
         "value_pos": 7,
         "pos_diff": 12,
         "settlement": {
@@ -78,7 +78,7 @@
       "id": "espn:401850712",
       "league": "Чили Примера",
       "first_seen": "2026-12-04T09:27:32.690341",
-      "last_seen": "2026-12-05T15:05:45.363979",
+      "last_seen": "2026-12-05T23:45:33.873449",
       "match": {
         "source": "espn",
         "event_id": "401850712",
@@ -89,21 +89,21 @@
         "home": "O'Higgins",
         "away": "Coquimbo Unido",
         "home_pos": 13,
-        "away_pos": 4,
+        "away_pos": 5,
         "home_pts": 32,
         "away_pts": 44,
         "home_form": "LDLLW",
         "away_form": "LWDWW",
-        "home_odds": 1.88,
-        "draw_odds": 3.6,
-        "away_odds": 3.8,
+        "home_odds": 1.75,
+        "draw_odds": 3.7,
+        "away_odds": 4.35,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
         "value_team": "Coquimbo Unido",
         "value_side": "away",
-        "value_odds": 3.8,
-        "value_pos": 4,
-        "pos_diff": 9,
+        "value_odds": 4.35,
+        "value_pos": 5,
+        "pos_diff": 8,
         "settlement": {
           "status": "pending",
           "icon": "⚪",
@@ -115,7 +115,7 @@
       "id": "espn:401888229",
       "league": "Турция Суперлига",
       "first_seen": "2026-12-04T09:27:32.690341",
-      "last_seen": "2026-12-05T15:05:45.363979",
+      "last_seen": "2026-12-05T23:45:33.873449",
       "match": {
         "source": "espn",
         "event_id": "401888229",
@@ -5893,5 +5893,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-05T15:05:45.363979"
+  "generated_at": "2026-12-05T23:45:33.873449"
 }
