@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T23:45:33.873449",
+  "generated_at": "2026-12-06T15:06:34.247539",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 18,
-    "fixtures_found": 61,
-    "with_odds": 30,
+    "leagues_checked": 16,
+    "fixtures_found": 40,
+    "with_odds": 15,
     "leagues_detail": [
       [
         "bra.1",
@@ -67,7 +67,7 @@
       [
         "per.1",
         "Перу Лига 1",
-        "no_matches"
+        "ok"
       ],
       [
         "ven.1",
@@ -97,7 +97,7 @@
       [
         "jpn.1",
         "Япония J-League",
-        "ok"
+        "no_matches"
       ],
       [
         "jpn.2",
@@ -112,7 +112,7 @@
       [
         "ind.1",
         "Индия Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "idn.1",
@@ -132,7 +132,7 @@
       [
         "aus.1",
         "Австралия А-Лига",
-        "ok"
+        "no_matches"
       ],
       [
         "nga.1",
@@ -274,14 +274,14 @@
         "away_pts": 65,
         "home_form": "DWLDD",
         "away_form": "WDWWW",
-        "home_odds": 2.25,
-        "draw_odds": 3.6,
-        "away_odds": 2.85,
+        "home_odds": 1.97,
+        "draw_odds": 3.9,
+        "away_odds": 3.2,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
         "value_team": "Colo Colo",
         "value_side": "away",
-        "value_odds": 2.85,
+        "value_odds": 3.2,
         "value_pos": 1,
         "pos_diff": 13,
         "settlement": {
@@ -293,38 +293,38 @@
       }
     },
     {
-      "league": "Япония J-League",
+      "league": "Норвегия Элитесерен",
       "match": {
         "source": "espn",
-        "event_id": "401877511",
+        "event_id": "401843503",
         "fixture_id": null,
-        "league_slug": "jpn.1",
+        "league_slug": "nor.1",
         "league_id": null,
         "season": null,
-        "home": "Gamba Osaka",
-        "away": "Yokohama F. Marinos",
-        "home_pos": 19,
-        "away_pos": 7,
-        "home_pts": 15,
-        "away_pts": 27,
-        "home_form": "LWWLL",
-        "away_form": "DWDDW",
-        "home_odds": 2.3,
-        "draw_odds": 3.71,
-        "away_odds": 3.07,
-        "bookmaker": "Pinnacle",
-        "time": "2026-12-06T06:00Z",
-        "value_team": "Yokohama F. Marinos",
+        "home": "Kristiansund BK",
+        "away": "Lillestrom",
+        "home_pos": 14,
+        "away_pos": 4,
+        "home_pts": 27,
+        "away_pts": 51,
+        "home_form": "LDWWD",
+        "away_form": "WDWWL",
+        "home_odds": 2.17,
+        "draw_odds": 3.5,
+        "away_odds": 2.6,
+        "bookmaker": "PMU (FR)",
+        "time": "2026-12-06T16:00Z",
+        "value_team": "Lillestrom",
         "value_side": "away",
-        "value_odds": 3.07,
-        "value_pos": 7,
-        "pos_diff": 12,
+        "value_odds": 2.6,
+        "value_pos": 4,
+        "pos_diff": 10,
         "settlement": {
           "status": "pending",
           "icon": "⚪",
           "label": "матч не завершен"
         },
-        "signal_id": "espn:401877511"
+        "signal_id": "espn:401843503"
       }
     },
     {
@@ -344,8 +344,8 @@
         "away_pts": 44,
         "home_form": "LDLLW",
         "away_form": "LWDWW",
-        "home_odds": 1.75,
-        "draw_odds": 3.7,
+        "home_odds": 1.71,
+        "draw_odds": 3.85,
         "away_odds": 4.35,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
@@ -361,42 +361,7 @@
         },
         "signal_id": "espn:401850712"
       }
-    },
-    {
-      "league": "Турция Суперлига",
-      "match": {
-        "source": "espn",
-        "event_id": "401888229",
-        "fixture_id": null,
-        "league_slug": "tur.1",
-        "league_id": null,
-        "season": null,
-        "home": "Erzurum BB",
-        "away": "Kocaelispor",
-        "home_pos": 14,
-        "away_pos": 8,
-        "home_pts": 14,
-        "away_pts": 23,
-        "home_form": "LLLLW",
-        "away_form": "WDWDW",
-        "home_odds": 2.45,
-        "draw_odds": 2.9,
-        "away_odds": 2.63,
-        "bookmaker": "PMU (FR)",
-        "time": "2026-12-06T10:30Z",
-        "value_team": "Kocaelispor",
-        "value_side": "away",
-        "value_odds": 2.63,
-        "value_pos": 8,
-        "pos_diff": 6,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401888229"
-      }
     }
   ],
-  "history_count": 141
+  "history_count": 142
 }

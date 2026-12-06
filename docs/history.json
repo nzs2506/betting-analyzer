@@ -1,10 +1,47 @@
 {
   "signals": [
     {
+      "id": "espn:401843503",
+      "league": "Норвегия Элитесерен",
+      "first_seen": "2026-12-06T15:06:34.247539",
+      "last_seen": "2026-12-06T15:06:34.247539",
+      "match": {
+        "source": "espn",
+        "event_id": "401843503",
+        "fixture_id": null,
+        "league_slug": "nor.1",
+        "league_id": null,
+        "season": null,
+        "home": "Kristiansund BK",
+        "away": "Lillestrom",
+        "home_pos": 14,
+        "away_pos": 4,
+        "home_pts": 27,
+        "away_pts": 51,
+        "home_form": "LDWWD",
+        "away_form": "WDWWL",
+        "home_odds": 2.17,
+        "draw_odds": 3.5,
+        "away_odds": 2.6,
+        "bookmaker": "PMU (FR)",
+        "time": "2026-12-06T16:00Z",
+        "value_team": "Lillestrom",
+        "value_side": "away",
+        "value_odds": 2.6,
+        "value_pos": 4,
+        "pos_diff": 10,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
       "id": "espn:401850708",
       "league": "Чили Примера",
       "first_seen": "2026-12-04T09:27:32.690341",
-      "last_seen": "2026-12-05T23:45:33.873449",
+      "last_seen": "2026-12-06T15:06:34.247539",
       "match": {
         "source": "espn",
         "event_id": "401850708",
@@ -20,14 +57,14 @@
         "away_pts": 65,
         "home_form": "DWLDD",
         "away_form": "WDWWW",
-        "home_odds": 2.25,
-        "draw_odds": 3.6,
-        "away_odds": 2.85,
+        "home_odds": 1.97,
+        "draw_odds": 3.9,
+        "away_odds": 3.2,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
         "value_team": "Colo Colo",
         "value_side": "away",
-        "value_odds": 2.85,
+        "value_odds": 3.2,
         "value_pos": 1,
         "pos_diff": 13,
         "settlement": {
@@ -68,9 +105,14 @@
         "value_pos": 7,
         "pos_diff": 12,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 0,
+          "away_score": 0,
+          "score": "0:0",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -78,7 +120,7 @@
       "id": "espn:401850712",
       "league": "Чили Примера",
       "first_seen": "2026-12-04T09:27:32.690341",
-      "last_seen": "2026-12-05T23:45:33.873449",
+      "last_seen": "2026-12-06T15:06:34.247539",
       "match": {
         "source": "espn",
         "event_id": "401850712",
@@ -94,8 +136,8 @@
         "away_pts": 44,
         "home_form": "LDLLW",
         "away_form": "LWDWW",
-        "home_odds": 1.75,
-        "draw_odds": 3.7,
+        "home_odds": 1.71,
+        "draw_odds": 3.85,
         "away_odds": 4.35,
         "bookmaker": "LeoVegas (SE)",
         "time": "2026-12-06T21:00Z",
@@ -142,9 +184,14 @@
         "value_pos": 8,
         "pos_diff": 6,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 2,
+          "away_score": 2,
+          "score": "2:2",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -5893,5 +5940,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-05T23:45:33.873449"
+  "generated_at": "2026-12-06T15:06:34.247539"
 }
