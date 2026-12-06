@@ -31,9 +31,14 @@
         "value_pos": 4,
         "pos_diff": 10,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 4,
+          "away_score": 0,
+          "score": "4:0",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -68,9 +73,14 @@
         "value_pos": 1,
         "pos_diff": 13,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 1,
+          "away_score": 0,
+          "score": "1:0",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -147,9 +157,14 @@
         "value_pos": 5,
         "pos_diff": 8,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 2,
+          "away_score": 1,
+          "score": "2:1",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -5940,5 +5955,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-06T15:06:34.247539"
+  "generated_at": "2026-12-06T23:51:33.199561"
 }

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T15:06:34.247539",
+  "generated_at": "2026-12-06T23:51:33.199561",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 16,
-    "fixtures_found": 40,
-    "with_odds": 15,
+    "leagues_checked": 10,
+    "fixtures_found": 14,
+    "with_odds": 3,
     "leagues_detail": [
       [
         "bra.1",
@@ -37,7 +37,7 @@
       [
         "chi.1",
         "Чили Примера",
-        "ok"
+        "no_matches"
       ],
       [
         "col.1",
@@ -47,12 +47,12 @@
       [
         "uru.1",
         "Уругвай Лига",
-        "ok"
+        "no_matches"
       ],
       [
         "ecu.1",
         "Эквадор ЛигаПро",
-        "ok"
+        "no_matches"
       ],
       [
         "bol.1",
@@ -87,7 +87,7 @@
       [
         "usa.1",
         "США MLS",
-        "ok"
+        "no_matches"
       ],
       [
         "usa.2",
@@ -162,7 +162,7 @@
       [
         "nor.1",
         "Норвегия Элитесерен",
-        "ok"
+        "no_matches"
       ],
       [
         "nor.2",
@@ -237,7 +237,7 @@
       [
         "aut.1",
         "Австрия Бундеслига",
-        "ok"
+        "no_matches"
       ],
       [
         "bel.1",
@@ -256,112 +256,6 @@
       ]
     ]
   },
-  "results": [
-    {
-      "league": "Чили Примера",
-      "match": {
-        "source": "espn",
-        "event_id": "401850708",
-        "fixture_id": null,
-        "league_slug": "chi.1",
-        "league_id": null,
-        "season": null,
-        "home": "Cobresal",
-        "away": "Colo Colo",
-        "home_pos": 14,
-        "away_pos": 1,
-        "home_pts": 30,
-        "away_pts": 65,
-        "home_form": "DWLDD",
-        "away_form": "WDWWW",
-        "home_odds": 1.97,
-        "draw_odds": 3.9,
-        "away_odds": 3.2,
-        "bookmaker": "LeoVegas (SE)",
-        "time": "2026-12-06T21:00Z",
-        "value_team": "Colo Colo",
-        "value_side": "away",
-        "value_odds": 3.2,
-        "value_pos": 1,
-        "pos_diff": 13,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401850708"
-      }
-    },
-    {
-      "league": "Норвегия Элитесерен",
-      "match": {
-        "source": "espn",
-        "event_id": "401843503",
-        "fixture_id": null,
-        "league_slug": "nor.1",
-        "league_id": null,
-        "season": null,
-        "home": "Kristiansund BK",
-        "away": "Lillestrom",
-        "home_pos": 14,
-        "away_pos": 4,
-        "home_pts": 27,
-        "away_pts": 51,
-        "home_form": "LDWWD",
-        "away_form": "WDWWL",
-        "home_odds": 2.17,
-        "draw_odds": 3.5,
-        "away_odds": 2.6,
-        "bookmaker": "PMU (FR)",
-        "time": "2026-12-06T16:00Z",
-        "value_team": "Lillestrom",
-        "value_side": "away",
-        "value_odds": 2.6,
-        "value_pos": 4,
-        "pos_diff": 10,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401843503"
-      }
-    },
-    {
-      "league": "Чили Примера",
-      "match": {
-        "source": "espn",
-        "event_id": "401850712",
-        "fixture_id": null,
-        "league_slug": "chi.1",
-        "league_id": null,
-        "season": null,
-        "home": "O'Higgins",
-        "away": "Coquimbo Unido",
-        "home_pos": 13,
-        "away_pos": 5,
-        "home_pts": 32,
-        "away_pts": 44,
-        "home_form": "LDLLW",
-        "away_form": "LWDWW",
-        "home_odds": 1.71,
-        "draw_odds": 3.85,
-        "away_odds": 4.35,
-        "bookmaker": "LeoVegas (SE)",
-        "time": "2026-12-06T21:00Z",
-        "value_team": "Coquimbo Unido",
-        "value_side": "away",
-        "value_odds": 4.35,
-        "value_pos": 5,
-        "pos_diff": 8,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401850712"
-      }
-    }
-  ],
+  "results": [],
   "history_count": 142
 }
