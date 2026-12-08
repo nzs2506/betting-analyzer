@@ -290,9 +290,9 @@
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0"
       },
-      "last_seen_report": "2026-12-06T23:51:33.199561",
+      "last_seen_report": "2026-12-08T17:34:13.470988",
       "last_heartbeat_slot": "2026-12-06:morning",
-      "last_empty_report": "2026-11-24T16:53:07.831447"
+      "last_empty_report": "2026-12-08T17:34:13.470988"
     },
     "1339552963": {
       "initialized": true,
@@ -584,7 +584,7 @@
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0"
       },
-      "last_seen_report": "2026-12-06T23:51:33.199561",
+      "last_seen_report": "2026-12-08T17:34:13.470988",
       "last_heartbeat_slot": "2026-06-21:evening",
       "last_empty_report": "2026-06-22T18:58:38.572929",
       "send_error": "403"
@@ -879,7 +879,7 @@
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0"
       },
-      "last_seen_report": "2026-12-06T23:51:33.199561",
+      "last_seen_report": "2026-12-08T17:34:13.470988",
       "send_error": "403"
     },
     "351131518": {
@@ -1172,9 +1172,9 @@
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0"
       },
-      "last_seen_report": "2026-12-06T23:51:33.199561",
+      "last_seen_report": "2026-12-08T17:34:13.470988",
       "send_error": "403"
     }
   },
-  "last_report": "2026-12-06T23:51:33.199561"
+  "last_report": "2026-12-08T17:34:13.470988"
 }
