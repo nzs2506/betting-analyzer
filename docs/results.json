@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T17:34:13.470988",
+  "generated_at": "2026-12-09T03:08:54.127281",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 4,
-    "fixtures_found": 10,
-    "with_odds": 1,
+    "leagues_checked": 10,
+    "fixtures_found": 18,
+    "with_odds": 6,
     "leagues_detail": [
       [
         "bra.1",
@@ -52,12 +52,12 @@
       [
         "ecu.1",
         "Эквадор ЛигаПро",
-        "no_matches"
+        "ok"
       ],
       [
         "bol.1",
         "Боливия Лига",
-        "no_matches"
+        "ok"
       ],
       [
         "par.1",
@@ -67,7 +67,7 @@
       [
         "per.1",
         "Перу Лига 1",
-        "ok"
+        "no_matches"
       ],
       [
         "ven.1",
@@ -132,7 +132,7 @@
       [
         "aus.1",
         "Австралия А-Лига",
-        "no_matches"
+        "ok"
       ],
       [
         "nga.1",
@@ -202,7 +202,7 @@
       [
         "sco.2",
         "Шотландия Чемпионшип",
-        "no_matches"
+        "ok"
       ],
       [
         "irl.1",
@@ -217,7 +217,7 @@
       [
         "tur.1",
         "Турция Суперлига",
-        "no_matches"
+        "ok"
       ],
       [
         "tur.2",
@@ -237,12 +237,12 @@
       [
         "aut.1",
         "Австрия Бундеслига",
-        "no_matches"
+        "ok"
       ],
       [
         "bel.1",
         "Бельгия Про Лига",
-        "no_matches"
+        "ok"
       ],
       [
         "api-football",
@@ -256,6 +256,77 @@
       ]
     ]
   },
-  "results": [],
-  "history_count": 142
+  "results": [
+    {
+      "league": "Австралия А-Лига",
+      "match": {
+        "source": "espn",
+        "event_id": "401892128",
+        "fixture_id": null,
+        "league_slug": "aus.1",
+        "league_id": null,
+        "season": null,
+        "home": "Adelaide United FC",
+        "away": "Macarthur FC",
+        "home_pos": 12,
+        "away_pos": 3,
+        "home_pts": 1,
+        "away_pts": 11,
+        "home_form": "LLWLD",
+        "away_form": "WWLDD",
+        "home_odds": 2.2,
+        "draw_odds": 3.7,
+        "away_odds": 2.8,
+        "bookmaker": "Unibet (SE)",
+        "time": "2026-12-11T08:40Z",
+        "value_team": "Macarthur FC",
+        "value_side": "away",
+        "value_odds": 2.8,
+        "value_pos": 3,
+        "pos_diff": 9,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        },
+        "signal_id": "espn:401892128"
+      }
+    },
+    {
+      "league": "Турция Суперлига",
+      "match": {
+        "source": "espn",
+        "event_id": "401888364",
+        "fixture_id": null,
+        "league_slug": "tur.1",
+        "league_id": null,
+        "season": null,
+        "home": "Çorum FK",
+        "away": "Amed SFK",
+        "home_pos": 11,
+        "away_pos": 4,
+        "home_pts": 16,
+        "away_pts": 27,
+        "home_form": "LLLLW",
+        "away_form": "DWLLW",
+        "home_odds": 2.32,
+        "draw_odds": 3.3,
+        "away_odds": 2.55,
+        "bookmaker": "PMU (FR)",
+        "time": "2026-12-11T17:00Z",
+        "value_team": "Amed SFK",
+        "value_side": "away",
+        "value_odds": 2.55,
+        "value_pos": 4,
+        "pos_diff": 7,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        },
+        "signal_id": "espn:401888364"
+      }
+    }
+  ],
+  "history_count": 144
 }

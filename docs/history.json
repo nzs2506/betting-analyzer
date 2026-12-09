@@ -1,6 +1,80 @@
 {
   "signals": [
     {
+      "id": "espn:401892128",
+      "league": "Австралия А-Лига",
+      "first_seen": "2026-12-09T03:08:54.127281",
+      "last_seen": "2026-12-09T03:08:54.127281",
+      "match": {
+        "source": "espn",
+        "event_id": "401892128",
+        "fixture_id": null,
+        "league_slug": "aus.1",
+        "league_id": null,
+        "season": null,
+        "home": "Adelaide United FC",
+        "away": "Macarthur FC",
+        "home_pos": 12,
+        "away_pos": 3,
+        "home_pts": 1,
+        "away_pts": 11,
+        "home_form": "LLWLD",
+        "away_form": "WWLDD",
+        "home_odds": 2.2,
+        "draw_odds": 3.7,
+        "away_odds": 2.8,
+        "bookmaker": "Unibet (SE)",
+        "time": "2026-12-11T08:40Z",
+        "value_team": "Macarthur FC",
+        "value_side": "away",
+        "value_odds": 2.8,
+        "value_pos": 3,
+        "pos_diff": 9,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
+      "id": "espn:401888364",
+      "league": "Турция Суперлига",
+      "first_seen": "2026-12-09T03:08:54.127281",
+      "last_seen": "2026-12-09T03:08:54.127281",
+      "match": {
+        "source": "espn",
+        "event_id": "401888364",
+        "fixture_id": null,
+        "league_slug": "tur.1",
+        "league_id": null,
+        "season": null,
+        "home": "Çorum FK",
+        "away": "Amed SFK",
+        "home_pos": 11,
+        "away_pos": 4,
+        "home_pts": 16,
+        "away_pts": 27,
+        "home_form": "LLLLW",
+        "away_form": "DWLLW",
+        "home_odds": 2.32,
+        "draw_odds": 3.3,
+        "away_odds": 2.55,
+        "bookmaker": "PMU (FR)",
+        "time": "2026-12-11T17:00Z",
+        "value_team": "Amed SFK",
+        "value_side": "away",
+        "value_odds": 2.55,
+        "value_pos": 4,
+        "pos_diff": 7,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
       "id": "espn:401843503",
       "league": "Норвегия Элитесерен",
       "first_seen": "2026-12-06T15:06:34.247539",
@@ -5955,5 +6029,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-08T17:34:13.470988"
+  "generated_at": "2026-12-09T03:08:54.127281"
 }
