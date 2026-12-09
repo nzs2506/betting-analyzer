@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T03:08:54.127281",
+  "generated_at": "2026-12-09T19:52:49.873741",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
     "leagues_checked": 10,
-    "fixtures_found": 18,
+    "fixtures_found": 16,
     "with_odds": 6,
     "leagues_detail": [
       [
