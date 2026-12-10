@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T19:52:49.873741",
+  "generated_at": "2026-12-10T21:52:44.538587",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 10,
-    "fixtures_found": 16,
-    "with_odds": 6,
+    "leagues_checked": 15,
+    "fixtures_found": 47,
+    "with_odds": 19,
     "leagues_detail": [
       [
         "bra.1",
@@ -27,7 +27,7 @@
       [
         "arg.1",
         "Аргентина Примера",
-        "no_matches"
+        "ok"
       ],
       [
         "arg.2",
@@ -42,7 +42,7 @@
       [
         "col.1",
         "Колумбия Примера А",
-        "ok"
+        "no_matches"
       ],
       [
         "uru.1",
@@ -72,7 +72,7 @@
       [
         "ven.1",
         "Венесуэла Примера",
-        "no_matches"
+        "ok"
       ],
       [
         "mex.1",
@@ -87,7 +87,7 @@
       [
         "usa.1",
         "США MLS",
-        "no_matches"
+        "ok"
       ],
       [
         "usa.2",
@@ -97,7 +97,7 @@
       [
         "jpn.1",
         "Япония J-League",
-        "no_matches"
+        "ok"
       ],
       [
         "jpn.2",
@@ -197,7 +197,7 @@
       [
         "sco.1",
         "Шотландия Премьершип",
-        "no_matches"
+        "ok"
       ],
       [
         "sco.2",
@@ -227,7 +227,7 @@
       [
         "gre.1",
         "Греция Суперлига",
-        "no_matches"
+        "ok"
       ],
       [
         "rou.1",
@@ -326,7 +326,42 @@
         },
         "signal_id": "espn:401888364"
       }
+    },
+    {
+      "league": "Турция Суперлига",
+      "match": {
+        "source": "espn",
+        "event_id": "401888221",
+        "fixture_id": null,
+        "league_slug": "tur.1",
+        "league_id": null,
+        "season": null,
+        "home": "Erzurum BB",
+        "away": "Kasimpasa",
+        "home_pos": 13,
+        "away_pos": 7,
+        "home_pts": 15,
+        "away_pts": 24,
+        "home_form": "DLLLL",
+        "away_form": "DLWWD",
+        "home_odds": 2.5,
+        "draw_odds": 3.19,
+        "away_odds": 2.73,
+        "bookmaker": "Nordic Bet",
+        "time": "2026-12-12T10:30Z",
+        "value_team": "Kasimpasa",
+        "value_side": "away",
+        "value_odds": 2.73,
+        "value_pos": 7,
+        "pos_diff": 6,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        },
+        "signal_id": "espn:401888221"
+      }
     }
   ],
-  "history_count": 144
+  "history_count": 145
 }

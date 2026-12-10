@@ -1,10 +1,47 @@
 {
   "signals": [
     {
+      "id": "espn:401888221",
+      "league": "Турция Суперлига",
+      "first_seen": "2026-12-10T21:52:44.538587",
+      "last_seen": "2026-12-10T21:52:44.538587",
+      "match": {
+        "source": "espn",
+        "event_id": "401888221",
+        "fixture_id": null,
+        "league_slug": "tur.1",
+        "league_id": null,
+        "season": null,
+        "home": "Erzurum BB",
+        "away": "Kasimpasa",
+        "home_pos": 13,
+        "away_pos": 7,
+        "home_pts": 15,
+        "away_pts": 24,
+        "home_form": "DLLLL",
+        "away_form": "DLWWD",
+        "home_odds": 2.5,
+        "draw_odds": 3.19,
+        "away_odds": 2.73,
+        "bookmaker": "Nordic Bet",
+        "time": "2026-12-12T10:30Z",
+        "value_team": "Kasimpasa",
+        "value_side": "away",
+        "value_odds": 2.73,
+        "value_pos": 7,
+        "pos_diff": 6,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
       "id": "espn:401892128",
       "league": "Австралия А-Лига",
       "first_seen": "2026-12-09T03:08:54.127281",
-      "last_seen": "2026-12-09T19:52:49.873741",
+      "last_seen": "2026-12-10T21:52:44.538587",
       "match": {
         "source": "espn",
         "event_id": "401892128",
@@ -41,7 +78,7 @@
       "id": "espn:401888364",
       "league": "Турция Суперлига",
       "first_seen": "2026-12-09T03:08:54.127281",
-      "last_seen": "2026-12-09T19:52:49.873741",
+      "last_seen": "2026-12-10T21:52:44.538587",
       "match": {
         "source": "espn",
         "event_id": "401888364",
@@ -6029,5 +6066,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-09T19:52:49.873741"
+  "generated_at": "2026-12-10T21:52:44.538587"
 }
