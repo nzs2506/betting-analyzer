@@ -292,11 +292,11 @@
         "espn:401850712": "completed|lose|2:1",
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0",
-        "espn:401892128": "pending||",
-        "espn:401888364": "pending||",
+        "espn:401892128": "completed|win|0:1",
+        "espn:401888364": "completed|win|0:4",
         "espn:401888221": "pending||"
       },
-      "last_seen_report": "2026-12-10T21:52:44.538587",
+      "last_seen_report": "2026-12-11T22:46:19.612340",
       "last_heartbeat_slot": "2026-12-09:evening",
       "last_empty_report": "2026-12-08T17:34:13.470988"
     },
@@ -592,11 +592,11 @@
         "espn:401850712": "completed|lose|2:1",
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0",
-        "espn:401892128": "pending||",
-        "espn:401888364": "pending||",
+        "espn:401892128": "completed|win|0:1",
+        "espn:401888364": "completed|win|0:4",
         "espn:401888221": "pending||"
       },
-      "last_seen_report": "2026-12-10T21:52:44.538587",
+      "last_seen_report": "2026-12-11T22:46:19.612340",
       "last_heartbeat_slot": "2026-06-21:evening",
       "last_empty_report": "2026-06-22T18:58:38.572929",
       "send_error": "403"
@@ -893,11 +893,11 @@
         "espn:401850712": "completed|lose|2:1",
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0",
-        "espn:401892128": "pending||",
-        "espn:401888364": "pending||",
+        "espn:401892128": "completed|win|0:1",
+        "espn:401888364": "completed|win|0:4",
         "espn:401888221": "pending||"
       },
-      "last_seen_report": "2026-12-10T21:52:44.538587",
+      "last_seen_report": "2026-12-11T22:46:19.612340",
       "send_error": "403"
     },
     "351131518": {
@@ -1192,13 +1192,13 @@
         "espn:401850712": "completed|lose|2:1",
         "espn:401888229": "completed|lose|2:2",
         "espn:401843503": "completed|lose|4:0",
-        "espn:401892128": "pending||",
-        "espn:401888364": "pending||",
+        "espn:401892128": "completed|win|0:1",
+        "espn:401888364": "completed|win|0:4",
         "espn:401888221": "pending||"
       },
-      "last_seen_report": "2026-12-10T21:52:44.538587",
+      "last_seen_report": "2026-12-11T22:46:19.612340",
       "send_error": "403"
     }
   },
-  "last_report": "2026-12-10T21:52:44.538587"
+  "last_report": "2026-12-11T22:46:19.612340"
 }
