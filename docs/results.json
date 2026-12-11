@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T21:52:44.538587",
+  "generated_at": "2026-12-11T22:46:19.612340",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 15,
-    "fixtures_found": 47,
-    "with_odds": 19,
+    "leagues_checked": 19,
+    "fixtures_found": 78,
+    "with_odds": 31,
     "leagues_detail": [
       [
         "bra.1",
@@ -32,7 +32,7 @@
       [
         "arg.2",
         "Аргентина Насьональ Б",
-        "no_matches"
+        "ok"
       ],
       [
         "chi.1",
@@ -42,7 +42,7 @@
       [
         "col.1",
         "Колумбия Примера А",
-        "no_matches"
+        "ok"
       ],
       [
         "uru.1",
@@ -67,7 +67,7 @@
       [
         "per.1",
         "Перу Лига 1",
-        "no_matches"
+        "ok"
       ],
       [
         "ven.1",
@@ -162,7 +162,7 @@
       [
         "nor.1",
         "Норвегия Элитесерен",
-        "no_matches"
+        "ok"
       ],
       [
         "nor.2",
@@ -258,76 +258,6 @@
   },
   "results": [
     {
-      "league": "Австралия А-Лига",
-      "match": {
-        "source": "espn",
-        "event_id": "401892128",
-        "fixture_id": null,
-        "league_slug": "aus.1",
-        "league_id": null,
-        "season": null,
-        "home": "Adelaide United FC",
-        "away": "Macarthur FC",
-        "home_pos": 12,
-        "away_pos": 3,
-        "home_pts": 1,
-        "away_pts": 11,
-        "home_form": "LLWLD",
-        "away_form": "WWLDD",
-        "home_odds": 2.2,
-        "draw_odds": 3.7,
-        "away_odds": 2.8,
-        "bookmaker": "Unibet (SE)",
-        "time": "2026-12-11T08:40Z",
-        "value_team": "Macarthur FC",
-        "value_side": "away",
-        "value_odds": 2.8,
-        "value_pos": 3,
-        "pos_diff": 9,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401892128"
-      }
-    },
-    {
-      "league": "Турция Суперлига",
-      "match": {
-        "source": "espn",
-        "event_id": "401888364",
-        "fixture_id": null,
-        "league_slug": "tur.1",
-        "league_id": null,
-        "season": null,
-        "home": "Çorum FK",
-        "away": "Amed SFK",
-        "home_pos": 11,
-        "away_pos": 4,
-        "home_pts": 16,
-        "away_pts": 27,
-        "home_form": "LLLLW",
-        "away_form": "DWLLW",
-        "home_odds": 2.32,
-        "draw_odds": 3.3,
-        "away_odds": 2.55,
-        "bookmaker": "PMU (FR)",
-        "time": "2026-12-11T17:00Z",
-        "value_team": "Amed SFK",
-        "value_side": "away",
-        "value_odds": 2.55,
-        "value_pos": 4,
-        "pos_diff": 7,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401888364"
-      }
-    },
-    {
       "league": "Турция Суперлига",
       "match": {
         "source": "espn",
@@ -345,13 +275,13 @@
         "home_form": "DLLLL",
         "away_form": "DLWWD",
         "home_odds": 2.5,
-        "draw_odds": 3.19,
-        "away_odds": 2.73,
+        "draw_odds": 3.15,
+        "away_odds": 2.76,
         "bookmaker": "Nordic Bet",
         "time": "2026-12-12T10:30Z",
         "value_team": "Kasimpasa",
         "value_side": "away",
-        "value_odds": 2.73,
+        "value_odds": 2.76,
         "value_pos": 7,
         "pos_diff": 6,
         "settlement": {

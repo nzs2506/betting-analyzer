@@ -4,7 +4,7 @@
       "id": "espn:401888221",
       "league": "Турция Суперлига",
       "first_seen": "2026-12-10T21:52:44.538587",
-      "last_seen": "2026-12-10T21:52:44.538587",
+      "last_seen": "2026-12-11T22:46:19.612340",
       "match": {
         "source": "espn",
         "event_id": "401888221",
@@ -21,13 +21,13 @@
         "home_form": "DLLLL",
         "away_form": "DLWWD",
         "home_odds": 2.5,
-        "draw_odds": 3.19,
-        "away_odds": 2.73,
+        "draw_odds": 3.15,
+        "away_odds": 2.76,
         "bookmaker": "Nordic Bet",
         "time": "2026-12-12T10:30Z",
         "value_team": "Kasimpasa",
         "value_side": "away",
-        "value_odds": 2.73,
+        "value_odds": 2.76,
         "value_pos": 7,
         "pos_diff": 6,
         "settlement": {
@@ -68,9 +68,14 @@
         "value_pos": 3,
         "pos_diff": 9,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 0,
+          "away_score": 1,
+          "score": "0:1",
+          "outcome": "win",
+          "icon": "🟢",
+          "label": "прогноз сработал",
+          "roi": 1.8
         }
       }
     },
@@ -105,9 +110,14 @@
         "value_pos": 4,
         "pos_diff": 7,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 0,
+          "away_score": 4,
+          "score": "0:4",
+          "outcome": "win",
+          "icon": "🟢",
+          "label": "прогноз сработал",
+          "roi": 1.55
         }
       }
     },
@@ -6066,5 +6076,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-10T21:52:44.538587"
+  "generated_at": "2026-12-11T22:46:19.612340"
 }
