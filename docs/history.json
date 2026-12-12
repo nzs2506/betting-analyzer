@@ -1,6 +1,43 @@
 {
   "signals": [
     {
+      "id": "espn:401888223",
+      "league": "Турция Суперлига",
+      "first_seen": "2026-12-12T21:27:54.686823",
+      "last_seen": "2026-12-12T21:27:54.686823",
+      "match": {
+        "source": "espn",
+        "event_id": "401888223",
+        "fixture_id": null,
+        "league_slug": "tur.1",
+        "league_id": null,
+        "season": null,
+        "home": "Fenerbahce",
+        "away": "Trabzonspor",
+        "home_pos": 6,
+        "away_pos": 2,
+        "home_pts": 24,
+        "away_pts": 34,
+        "home_form": "DDWWD",
+        "away_form": "WWWWW",
+        "home_odds": 1.73,
+        "draw_odds": 4.2,
+        "away_odds": 3.9,
+        "bookmaker": "Marathon Bet",
+        "time": "2026-12-13T16:00Z",
+        "value_team": "Trabzonspor",
+        "value_side": "away",
+        "value_odds": 3.9,
+        "value_pos": 2,
+        "pos_diff": 4,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
       "id": "espn:401888221",
       "league": "Турция Суперлига",
       "first_seen": "2026-12-10T21:52:44.538587",
@@ -31,9 +68,14 @@
         "value_pos": 7,
         "pos_diff": 6,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 0,
+          "away_score": 1,
+          "score": "0:1",
+          "outcome": "win",
+          "icon": "🟢",
+          "label": "прогноз сработал",
+          "roi": 1.76
         }
       }
     },
@@ -6076,5 +6118,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-11T22:46:19.612340"
+  "generated_at": "2026-12-12T21:27:54.686823"
 }
