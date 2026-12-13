@@ -1,6 +1,43 @@
 {
   "signals": [
     {
+      "id": "espn:401892157",
+      "league": "Австралия А-Лига",
+      "first_seen": "2026-12-13T20:48:31.507140",
+      "last_seen": "2026-12-13T20:48:31.507140",
+      "match": {
+        "source": "espn",
+        "event_id": "401892157",
+        "fixture_id": null,
+        "league_slug": "aus.1",
+        "league_id": null,
+        "season": null,
+        "home": "Adelaide United FC",
+        "away": "Brisbane Roar FC",
+        "home_pos": 12,
+        "away_pos": 4,
+        "home_pts": 1,
+        "away_pts": 11,
+        "home_form": "LLLWL",
+        "away_form": "WDWDW",
+        "home_odds": 2.13,
+        "draw_odds": 3.68,
+        "away_odds": 3.0,
+        "bookmaker": "Marathon Bet",
+        "time": "2026-12-15T08:30Z",
+        "value_team": "Brisbane Roar FC",
+        "value_side": "away",
+        "value_odds": 3.0,
+        "value_pos": 4,
+        "pos_diff": 8,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
       "id": "espn:401888223",
       "league": "Турция Суперлига",
       "first_seen": "2026-12-12T21:27:54.686823",
@@ -31,9 +68,14 @@
         "value_pos": 2,
         "pos_diff": 4,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 3,
+          "away_score": 1,
+          "score": "3:1",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -6118,5 +6160,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-12T21:27:54.686823"
+  "generated_at": "2026-12-13T20:48:31.507140"
 }

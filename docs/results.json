@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T21:27:54.686823",
+  "generated_at": "2026-12-13T20:48:31.507140",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 18,
-    "fixtures_found": 51,
-    "with_odds": 21,
+    "leagues_checked": 10,
+    "fixtures_found": 11,
+    "with_odds": 2,
     "leagues_detail": [
       [
         "bra.1",
@@ -27,7 +27,7 @@
       [
         "arg.1",
         "Аргентина Примера",
-        "ok"
+        "no_matches"
       ],
       [
         "arg.2",
@@ -57,7 +57,7 @@
       [
         "bol.1",
         "Боливия Лига",
-        "ok"
+        "no_matches"
       ],
       [
         "par.1",
@@ -72,7 +72,7 @@
       [
         "ven.1",
         "Венесуэла Примера",
-        "ok"
+        "no_matches"
       ],
       [
         "mex.1",
@@ -87,7 +87,7 @@
       [
         "usa.1",
         "США MLS",
-        "ok"
+        "no_matches"
       ],
       [
         "usa.2",
@@ -97,7 +97,7 @@
       [
         "jpn.1",
         "Япония J-League",
-        "ok"
+        "no_matches"
       ],
       [
         "jpn.2",
@@ -162,7 +162,7 @@
       [
         "nor.1",
         "Норвегия Элитесерен",
-        "ok"
+        "no_matches"
       ],
       [
         "nor.2",
@@ -197,12 +197,12 @@
       [
         "sco.1",
         "Шотландия Премьершип",
-        "ok"
+        "no_matches"
       ],
       [
         "sco.2",
         "Шотландия Чемпионшип",
-        "no_matches"
+        "ok"
       ],
       [
         "irl.1",
@@ -237,12 +237,12 @@
       [
         "aut.1",
         "Австрия Бундеслига",
-        "ok"
+        "no_matches"
       ],
       [
         "bel.1",
         "Бельгия Про Лига",
-        "ok"
+        "no_matches"
       ],
       [
         "api-football",
@@ -258,40 +258,40 @@
   },
   "results": [
     {
-      "league": "Турция Суперлига",
+      "league": "Австралия А-Лига",
       "match": {
         "source": "espn",
-        "event_id": "401888223",
+        "event_id": "401892157",
         "fixture_id": null,
-        "league_slug": "tur.1",
+        "league_slug": "aus.1",
         "league_id": null,
         "season": null,
-        "home": "Fenerbahce",
-        "away": "Trabzonspor",
-        "home_pos": 6,
-        "away_pos": 2,
-        "home_pts": 24,
-        "away_pts": 34,
-        "home_form": "DDWWD",
-        "away_form": "WWWWW",
-        "home_odds": 1.73,
-        "draw_odds": 4.2,
-        "away_odds": 3.9,
+        "home": "Adelaide United FC",
+        "away": "Brisbane Roar FC",
+        "home_pos": 12,
+        "away_pos": 4,
+        "home_pts": 1,
+        "away_pts": 11,
+        "home_form": "LLLWL",
+        "away_form": "WDWDW",
+        "home_odds": 2.13,
+        "draw_odds": 3.68,
+        "away_odds": 3.0,
         "bookmaker": "Marathon Bet",
-        "time": "2026-12-13T16:00Z",
-        "value_team": "Trabzonspor",
+        "time": "2026-12-15T08:30Z",
+        "value_team": "Brisbane Roar FC",
         "value_side": "away",
-        "value_odds": 3.9,
-        "value_pos": 2,
-        "pos_diff": 4,
+        "value_odds": 3.0,
+        "value_pos": 4,
+        "pos_diff": 8,
         "settlement": {
           "status": "pending",
           "icon": "⚪",
           "label": "матч не завершен"
         },
-        "signal_id": "espn:401888223"
+        "signal_id": "espn:401892157"
       }
     }
   ],
-  "history_count": 146
+  "history_count": 147
 }
