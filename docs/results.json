@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T20:48:31.507140",
+  "generated_at": "2026-12-15T00:17:59.666455",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 10,
-    "fixtures_found": 11,
-    "with_odds": 2,
+    "leagues_checked": 6,
+    "fixtures_found": 10,
+    "with_odds": 3,
     "leagues_detail": [
       [
         "bra.1",
@@ -32,7 +32,7 @@
       [
         "arg.2",
         "Аргентина Насьональ Б",
-        "ok"
+        "no_matches"
       ],
       [
         "chi.1",
@@ -52,7 +52,7 @@
       [
         "ecu.1",
         "Эквадор ЛигаПро",
-        "ok"
+        "no_matches"
       ],
       [
         "bol.1",
@@ -67,7 +67,7 @@
       [
         "per.1",
         "Перу Лига 1",
-        "ok"
+        "no_matches"
       ],
       [
         "ven.1",
@@ -77,7 +77,7 @@
       [
         "mex.1",
         "Мексика Лига MX",
-        "ok"
+        "no_matches"
       ],
       [
         "mex.2",
@@ -97,7 +97,7 @@
       [
         "jpn.1",
         "Япония J-League",
-        "no_matches"
+        "ok"
       ],
       [
         "jpn.2",
@@ -217,7 +217,7 @@
       [
         "tur.1",
         "Турция Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "tur.2",
@@ -291,7 +291,42 @@
         },
         "signal_id": "espn:401892157"
       }
+    },
+    {
+      "league": "Япония J-League",
+      "match": {
+        "source": "espn",
+        "event_id": "401877544",
+        "fixture_id": null,
+        "league_slug": "jpn.1",
+        "league_id": null,
+        "season": null,
+        "home": "Kashima Antlers",
+        "away": "Machida Zelvia",
+        "home_pos": 9,
+        "away_pos": 3,
+        "home_pts": 25,
+        "away_pts": 37,
+        "home_form": "LLDDW",
+        "away_form": "WDWWL",
+        "home_odds": 2.3,
+        "draw_odds": 3.25,
+        "away_odds": 2.9,
+        "bookmaker": "Unibet (SE)",
+        "time": "2026-12-16T10:00Z",
+        "value_team": "Machida Zelvia",
+        "value_side": "away",
+        "value_odds": 2.9,
+        "value_pos": 3,
+        "pos_diff": 6,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        },
+        "signal_id": "espn:401877544"
+      }
     }
   ],
-  "history_count": 147
+  "history_count": 148
 }
