@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T16:38:25.165286",
+  "generated_at": "2026-12-16T23:43:27.169264",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 9,
-    "fixtures_found": 13,
+    "leagues_checked": 8,
+    "fixtures_found": 12,
     "with_odds": 6,
     "leagues_detail": [
       [
@@ -227,7 +227,7 @@
       [
         "gre.1",
         "Греция Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "rou.1",
