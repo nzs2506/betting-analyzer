@@ -299,10 +299,10 @@
         "espn:401888364": "completed|win|0:4",
         "espn:401888221": "completed|win|0:1",
         "espn:401888223": "completed|lose|3:1",
-        "espn:401892157": "pending||",
+        "espn:401892157": "completed|win|0:1",
         "espn:401877544": "pending||"
       },
-      "last_seen_report": "2026-12-15T00:17:59.666455",
+      "last_seen_report": "2026-12-16T01:51:26.678226",
       "last_heartbeat_slot": "2026-12-09:evening",
       "last_empty_report": "2026-12-08T17:34:13.470988"
     },
@@ -605,10 +605,10 @@
         "espn:401888364": "completed|win|0:4",
         "espn:401888221": "completed|win|0:1",
         "espn:401888223": "completed|lose|3:1",
-        "espn:401892157": "pending||",
+        "espn:401892157": "completed|win|0:1",
         "espn:401877544": "pending||"
       },
-      "last_seen_report": "2026-12-15T00:17:59.666455",
+      "last_seen_report": "2026-12-16T01:51:26.678226",
       "last_heartbeat_slot": "2026-06-21:evening",
       "last_empty_report": "2026-06-22T18:58:38.572929",
       "send_error": "403"
@@ -912,10 +912,10 @@
         "espn:401888364": "completed|win|0:4",
         "espn:401888221": "completed|win|0:1",
         "espn:401888223": "completed|lose|3:1",
-        "espn:401892157": "pending||",
+        "espn:401892157": "completed|win|0:1",
         "espn:401877544": "pending||"
       },
-      "last_seen_report": "2026-12-15T00:17:59.666455",
+      "last_seen_report": "2026-12-16T01:51:26.678226",
       "send_error": "403"
     },
     "351131518": {
@@ -1217,12 +1217,12 @@
         "espn:401888364": "completed|win|0:4",
         "espn:401888221": "completed|win|0:1",
         "espn:401888223": "completed|lose|3:1",
-        "espn:401892157": "pending||",
+        "espn:401892157": "completed|win|0:1",
         "espn:401877544": "pending||"
       },
-      "last_seen_report": "2026-12-15T00:17:59.666455",
+      "last_seen_report": "2026-12-16T01:51:26.678226",
       "send_error": "403"
     }
   },
-  "last_report": "2026-12-15T00:17:59.666455"
+  "last_report": "2026-12-16T01:51:26.678226"
 }
