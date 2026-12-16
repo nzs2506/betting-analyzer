@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T00:17:59.666455",
+  "generated_at": "2026-12-16T01:51:26.678226",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 6,
-    "fixtures_found": 10,
-    "with_odds": 3,
+    "leagues_checked": 9,
+    "fixtures_found": 17,
+    "with_odds": 8,
     "leagues_detail": [
       [
         "bra.1",
@@ -87,7 +87,7 @@
       [
         "usa.1",
         "США MLS",
-        "no_matches"
+        "ok"
       ],
       [
         "usa.2",
@@ -217,7 +217,7 @@
       [
         "tur.1",
         "Турция Суперлига",
-        "no_matches"
+        "ok"
       ],
       [
         "tur.2",
@@ -242,7 +242,7 @@
       [
         "bel.1",
         "Бельгия Про Лига",
-        "no_matches"
+        "ok"
       ],
       [
         "api-football",
@@ -257,41 +257,6 @@
     ]
   },
   "results": [
-    {
-      "league": "Австралия А-Лига",
-      "match": {
-        "source": "espn",
-        "event_id": "401892157",
-        "fixture_id": null,
-        "league_slug": "aus.1",
-        "league_id": null,
-        "season": null,
-        "home": "Adelaide United FC",
-        "away": "Brisbane Roar FC",
-        "home_pos": 12,
-        "away_pos": 4,
-        "home_pts": 1,
-        "away_pts": 11,
-        "home_form": "LLLWL",
-        "away_form": "WDWDW",
-        "home_odds": 2.13,
-        "draw_odds": 3.68,
-        "away_odds": 3.0,
-        "bookmaker": "Marathon Bet",
-        "time": "2026-12-15T08:30Z",
-        "value_team": "Brisbane Roar FC",
-        "value_side": "away",
-        "value_odds": 3.0,
-        "value_pos": 4,
-        "pos_diff": 8,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401892157"
-      }
-    },
     {
       "league": "Япония J-League",
       "match": {
@@ -309,14 +274,14 @@
         "away_pts": 37,
         "home_form": "LLDDW",
         "away_form": "WDWWL",
-        "home_odds": 2.3,
+        "home_odds": 2.28,
         "draw_odds": 3.25,
-        "away_odds": 2.9,
+        "away_odds": 2.95,
         "bookmaker": "Unibet (SE)",
         "time": "2026-12-16T10:00Z",
         "value_team": "Machida Zelvia",
         "value_side": "away",
-        "value_odds": 2.9,
+        "value_odds": 2.95,
         "value_pos": 3,
         "pos_diff": 6,
         "settlement": {

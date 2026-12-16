@@ -4,7 +4,7 @@
       "id": "espn:401877544",
       "league": "Япония J-League",
       "first_seen": "2026-12-15T00:17:59.666455",
-      "last_seen": "2026-12-15T00:17:59.666455",
+      "last_seen": "2026-12-16T01:51:26.678226",
       "match": {
         "source": "espn",
         "event_id": "401877544",
@@ -20,14 +20,14 @@
         "away_pts": 37,
         "home_form": "LLDDW",
         "away_form": "WDWWL",
-        "home_odds": 2.3,
+        "home_odds": 2.28,
         "draw_odds": 3.25,
-        "away_odds": 2.9,
+        "away_odds": 2.95,
         "bookmaker": "Unibet (SE)",
         "time": "2026-12-16T10:00Z",
         "value_team": "Machida Zelvia",
         "value_side": "away",
-        "value_odds": 2.9,
+        "value_odds": 2.95,
         "value_pos": 3,
         "pos_diff": 6,
         "settlement": {
@@ -68,9 +68,14 @@
         "value_pos": 4,
         "pos_diff": 8,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 0,
+          "away_score": 1,
+          "score": "0:1",
+          "outcome": "win",
+          "icon": "🟢",
+          "label": "прогноз сработал",
+          "roi": 2.0
         }
       }
     },
@@ -6197,5 +6202,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-15T00:17:59.666455"
+  "generated_at": "2026-12-16T01:51:26.678226"
 }
