@@ -4,7 +4,7 @@
       "id": "espn:401877492",
       "league": "Япония J-League",
       "first_seen": "2026-12-17T12:15:53.330602",
-      "last_seen": "2026-12-17T12:15:53.330602",
+      "last_seen": "2026-12-17T21:44:01.518843",
       "match": {
         "source": "espn",
         "event_id": "401877492",
@@ -22,12 +22,12 @@
         "away_form": "WDWLD",
         "home_odds": 2.55,
         "draw_odds": 3.1,
-        "away_odds": 2.9,
+        "away_odds": 2.95,
         "bookmaker": "Coolbet",
         "time": "2026-12-19T05:30Z",
         "value_team": "Shimizu S-Pulse",
         "value_side": "away",
-        "value_odds": 2.9,
+        "value_odds": 2.95,
         "value_pos": 15,
         "pos_diff": 5,
         "settlement": {
@@ -6244,5 +6244,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-17T12:15:53.330602"
+  "generated_at": "2026-12-17T21:44:01.518843"
 }
