@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T11:54:44.078349",
+  "generated_at": "2026-12-18T21:31:15.477054",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
     "leagues_checked": 10,
-    "fixtures_found": 53,
-    "with_odds": 21,
+    "fixtures_found": 49,
+    "with_odds": 19,
     "leagues_detail": [
       [
         "bra.1",
@@ -276,12 +276,12 @@
         "away_form": "WDWLD",
         "home_odds": 2.55,
         "draw_odds": 3.1,
-        "away_odds": 2.9,
+        "away_odds": 2.95,
         "bookmaker": "Coolbet",
         "time": "2026-12-19T05:30Z",
         "value_team": "Shimizu S-Pulse",
         "value_side": "away",
-        "value_odds": 2.9,
+        "value_odds": 2.95,
         "value_pos": 15,
         "pos_diff": 5,
         "settlement": {
