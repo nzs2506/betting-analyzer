@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T11:24:41.225954",
+  "generated_at": "2026-12-19T20:49:49.113897",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 8,
-    "fixtures_found": 37,
-    "with_odds": 9,
+    "leagues_checked": 6,
+    "fixtures_found": 19,
+    "with_odds": 7,
     "leagues_detail": [
       [
         "bra.1",
@@ -32,7 +32,7 @@
       [
         "arg.2",
         "Аргентина Насьональ Б",
-        "ok"
+        "no_matches"
       ],
       [
         "chi.1",
@@ -202,7 +202,7 @@
       [
         "sco.2",
         "Шотландия Чемпионшип",
-        "ok"
+        "no_matches"
       ],
       [
         "irl.1",
