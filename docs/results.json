@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T21:31:15.477054",
+  "generated_at": "2026-12-19T11:24:41.225954",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 10,
-    "fixtures_found": 49,
-    "with_odds": 19,
+    "leagues_checked": 8,
+    "fixtures_found": 37,
+    "with_odds": 9,
     "leagues_detail": [
       [
         "bra.1",
@@ -87,7 +87,7 @@
       [
         "usa.1",
         "США MLS",
-        "ok"
+        "no_matches"
       ],
       [
         "usa.2",
@@ -97,7 +97,7 @@
       [
         "jpn.1",
         "Япония J-League",
-        "ok"
+        "no_matches"
       ],
       [
         "jpn.2",
@@ -256,42 +256,6 @@
       ]
     ]
   },
-  "results": [
-    {
-      "league": "Япония J-League",
-      "match": {
-        "source": "espn",
-        "event_id": "401877492",
-        "fixture_id": null,
-        "league_slug": "jpn.1",
-        "league_id": null,
-        "season": null,
-        "home": "Avispa Fukuoka",
-        "away": "Shimizu S-Pulse",
-        "home_pos": 20,
-        "away_pos": 15,
-        "home_pts": 8,
-        "away_pts": 22,
-        "home_form": "LLLLL",
-        "away_form": "WDWLD",
-        "home_odds": 2.55,
-        "draw_odds": 3.1,
-        "away_odds": 2.95,
-        "bookmaker": "Coolbet",
-        "time": "2026-12-19T05:30Z",
-        "value_team": "Shimizu S-Pulse",
-        "value_side": "away",
-        "value_odds": 2.95,
-        "value_pos": 15,
-        "pos_diff": 5,
-        "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
-        },
-        "signal_id": "espn:401877492"
-      }
-    }
-  ],
+  "results": [],
   "history_count": 149
 }

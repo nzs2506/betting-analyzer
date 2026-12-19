@@ -31,9 +31,14 @@
         "value_pos": 15,
         "pos_diff": 5,
         "settlement": {
-          "status": "pending",
-          "icon": "⚪",
-          "label": "матч не завершен"
+          "status": "completed",
+          "home_score": 1,
+          "away_score": 1,
+          "score": "1:1",
+          "outcome": "lose",
+          "icon": "🔴",
+          "label": "прогноз не сработал",
+          "roi": -1
         }
       }
     },
@@ -6244,5 +6249,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T21:31:15.477054"
+  "generated_at": "2026-12-19T11:24:41.225954"
 }
