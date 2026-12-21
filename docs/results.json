@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T21:01:02.936457",
+  "generated_at": "2026-12-21T14:03:01.687031",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 3,
-    "fixtures_found": 5,
-    "with_odds": 2,
+    "leagues_checked": 4,
+    "fixtures_found": 6,
+    "with_odds": 1,
     "leagues_detail": [
       [
         "bra.1",
@@ -132,7 +132,7 @@
       [
         "aus.1",
         "Австралия А-Лига",
-        "ok"
+        "no_matches"
       ],
       [
         "nga.1",
@@ -202,7 +202,7 @@
       [
         "sco.2",
         "Шотландия Чемпионшип",
-        "no_matches"
+        "ok"
       ],
       [
         "irl.1",
@@ -227,7 +227,7 @@
       [
         "gre.1",
         "Греция Суперлига",
-        "no_matches"
+        "ok"
       ],
       [
         "rou.1",
