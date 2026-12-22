@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T13:22:54.318446",
+  "generated_at": "2026-12-22T22:42:28.014810",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 3,
-    "fixtures_found": 4,
+    "leagues_checked": 2,
+    "fixtures_found": 3,
     "with_odds": 0,
     "leagues_detail": [
       [
@@ -112,7 +112,7 @@
       [
         "ind.1",
         "Индия Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "idn.1",
