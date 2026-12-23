@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T13:00:06.949257",
+  "generated_at": "2026-12-23T22:30:28.200835",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 2,
-    "fixtures_found": 3,
+    "leagues_checked": 0,
+    "fixtures_found": 0,
     "with_odds": 0,
     "leagues_detail": [
       [
@@ -202,7 +202,7 @@
       [
         "sco.2",
         "Шотландия Чемпионшип",
-        "ok"
+        "no_matches"
       ],
       [
         "irl.1",
@@ -227,7 +227,7 @@
       [
         "gre.1",
         "Греция Суперлига",
-        "ok"
+        "no_matches"
       ],
       [
         "rou.1",
