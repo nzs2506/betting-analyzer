@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T22:26:51.646249",
+  "generated_at": "2026-12-25T12:58:22.680159",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
     "leagues_checked": 4,
-    "fixtures_found": 14,
-    "with_odds": 1,
+    "fixtures_found": 21,
+    "with_odds": 3,
     "leagues_detail": [
       [
         "bra.1",
