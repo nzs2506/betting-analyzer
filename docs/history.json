@@ -1,6 +1,43 @@
 {
   "signals": [
     {
+      "id": "espn:401892112",
+      "league": "Австралия А-Лига",
+      "first_seen": "2026-12-27T12:34:09.473912",
+      "last_seen": "2026-12-27T12:34:09.473912",
+      "match": {
+        "source": "espn",
+        "event_id": "401892112",
+        "fixture_id": null,
+        "league_slug": "aus.1",
+        "league_id": null,
+        "season": null,
+        "home": "Melbourne Victory",
+        "away": "Wellington Phoenix",
+        "home_pos": 8,
+        "away_pos": 2,
+        "home_pts": 9,
+        "away_pts": 16,
+        "home_form": "DWDDD",
+        "away_form": "LWWLD",
+        "home_odds": 2.33,
+        "draw_odds": 3.49,
+        "away_odds": 3.02,
+        "bookmaker": "Pinnacle",
+        "time": "2026-12-29T08:45Z",
+        "value_team": "Wellington Phoenix",
+        "value_side": "away",
+        "value_odds": 3.02,
+        "value_pos": 2,
+        "pos_diff": 6,
+        "settlement": {
+          "status": "pending",
+          "icon": "⚪",
+          "label": "матч не завершен"
+        }
+      }
+    },
+    {
       "id": "espn:401877492",
       "league": "Япония J-League",
       "first_seen": "2026-12-17T12:15:53.330602",
@@ -6249,5 +6286,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-26T21:19:07.771437"
+  "generated_at": "2026-12-27T12:34:09.473912"
 }
