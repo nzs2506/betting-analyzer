@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T12:34:09.473912",
+  "generated_at": "2026-12-27T21:49:51.253746",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 2,
-    "fixtures_found": 5,
+    "leagues_checked": 1,
+    "fixtures_found": 2,
     "with_odds": 2,
     "leagues_detail": [
       [
@@ -242,7 +242,7 @@
       [
         "bel.1",
         "Бельгия Про Лига",
-        "ok"
+        "no_matches"
       ],
       [
         "api-football",
@@ -274,14 +274,14 @@
         "away_pts": 16,
         "home_form": "DWDDD",
         "away_form": "LWWLD",
-        "home_odds": 2.33,
+        "home_odds": 2.32,
         "draw_odds": 3.49,
-        "away_odds": 3.02,
+        "away_odds": 3.03,
         "bookmaker": "Pinnacle",
         "time": "2026-12-29T08:45Z",
         "value_team": "Wellington Phoenix",
         "value_side": "away",
-        "value_odds": 3.02,
+        "value_odds": 3.03,
         "value_pos": 2,
         "pos_diff": 6,
         "settlement": {
