@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T21:49:51.253746",
+  "generated_at": "2026-12-28T15:26:41.460836",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 1,
-    "fixtures_found": 2,
+    "leagues_checked": 2,
+    "fixtures_found": 8,
     "with_odds": 2,
     "leagues_detail": [
       [
@@ -197,7 +197,7 @@
       [
         "sco.1",
         "Шотландия Премьершип",
-        "no_matches"
+        "ok"
       ],
       [
         "sco.2",
@@ -274,14 +274,14 @@
         "away_pts": 16,
         "home_form": "DWDDD",
         "away_form": "LWWLD",
-        "home_odds": 2.32,
-        "draw_odds": 3.49,
-        "away_odds": 3.03,
+        "home_odds": 2.34,
+        "draw_odds": 3.54,
+        "away_odds": 3.06,
         "bookmaker": "Pinnacle",
         "time": "2026-12-29T08:45Z",
         "value_team": "Wellington Phoenix",
         "value_side": "away",
-        "value_odds": 3.03,
+        "value_odds": 3.06,
         "value_pos": 2,
         "pos_diff": 6,
         "settlement": {
