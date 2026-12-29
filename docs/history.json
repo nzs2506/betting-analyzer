@@ -4,7 +4,7 @@
       "id": "espn:401892112",
       "league": "Австралия А-Лига",
       "first_seen": "2026-12-27T12:34:09.473912",
-      "last_seen": "2026-12-28T15:26:41.460836",
+      "last_seen": "2026-12-29T01:26:30.027181",
       "match": {
         "source": "espn",
         "event_id": "401892112",
@@ -20,14 +20,14 @@
         "away_pts": 16,
         "home_form": "DWDDD",
         "away_form": "LWWLD",
-        "home_odds": 2.34,
-        "draw_odds": 3.54,
-        "away_odds": 3.06,
+        "home_odds": 2.39,
+        "draw_odds": 3.5,
+        "away_odds": 3.07,
         "bookmaker": "Pinnacle",
         "time": "2026-12-29T08:45Z",
         "value_team": "Wellington Phoenix",
         "value_side": "away",
-        "value_odds": 3.06,
+        "value_odds": 3.07,
         "value_pos": 2,
         "pos_diff": 6,
         "settlement": {
@@ -6286,5 +6286,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-28T15:26:41.460836"
+  "generated_at": "2026-12-29T01:26:30.027181"
 }

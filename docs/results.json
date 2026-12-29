@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-28T15:26:41.460836",
+  "generated_at": "2026-12-29T01:26:30.027181",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
     "leagues_checked": 2,
-    "fixtures_found": 8,
-    "with_odds": 2,
+    "fixtures_found": 10,
+    "with_odds": 4,
     "leagues_detail": [
       [
         "bra.1",
@@ -274,14 +274,14 @@
         "away_pts": 16,
         "home_form": "DWDDD",
         "away_form": "LWWLD",
-        "home_odds": 2.34,
-        "draw_odds": 3.54,
-        "away_odds": 3.06,
+        "home_odds": 2.39,
+        "draw_odds": 3.5,
+        "away_odds": 3.07,
         "bookmaker": "Pinnacle",
         "time": "2026-12-29T08:45Z",
         "value_team": "Wellington Phoenix",
         "value_side": "away",
-        "value_odds": 3.06,
+        "value_odds": 3.07,
         "value_pos": 2,
         "pos_diff": 6,
         "settlement": {
