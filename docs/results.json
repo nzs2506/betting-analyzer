@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T23:12:56.634689",
+  "generated_at": "2026-12-31T13:49:25.987088",
   "settings": {
     "days_ahead": 2,
     "min_position_diff": 4
   },
   "stats": {
-    "leagues_checked": 1,
-    "fixtures_found": 4,
+    "leagues_checked": 3,
+    "fixtures_found": 13,
     "with_odds": 4,
     "leagues_detail": [
       [
@@ -82,7 +82,7 @@
       [
         "mex.2",
         "Мексика Лига Экспансьон",
-        "no_matches"
+        "no_data"
       ],
       [
         "usa.1",
@@ -197,12 +197,12 @@
       [
         "sco.1",
         "Шотландия Премьершип",
-        "no_matches"
+        "ok"
       ],
       [
         "sco.2",
         "Шотландия Чемпионшип",
-        "no_matches"
+        "ok"
       ],
       [
         "irl.1",
